@@ -1,0 +1,17 @@
+fy,state,e2w_units_min,e2w_units_max,e2w_units_mid,national_share_pct,data_status,source,confidence
+FY 2022-23,Maharashtra,138816,138816,138816,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Karnataka,102984,102984,102984,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Gujarat,75703,75703,75703,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Tamil Nadu,65770,65770,65770,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Rajasthan,61793,61793,61793,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Kerala,44433,44433,44433,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Delhi,36816,36816,36816,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Andhra Pradesh,29543,29543,29543,,Exact from deck Slide 10 (PIB Feb 2024),PIB PRID 2004449 (via deck Slide 10),Verified
+FY 2022-23,Telangana,,,,0,Excluded from central Vahan 4 in Feb 2024; download post-Mar 2026 backfill,PIB PRID 2004449 caveat,Missing
+FY 2024-25,Maharashtra,211900,212040,211970,17.5,Tracker range; verify exact CSV export from Vahan/Dataful,EVreporter / Marqstats (Vahan),Inferred
+FY 2024-25,Karnataka,148300,148462,148381,12.25,Tracker range; verify exact CSV export from Vahan/Dataful,EVreporter / Marqstats (Vahan),Inferred
+FY 2024-25,Tamil Nadu,118800,118800,118800,9.8,Lower bound (118800+); verify exact CSV export,Marqstats (Vahan),Inferred
+FY 2024-25,Uttar Pradesh,102800,102800,102800,,Lower bound (102800+); verify exact CSV export,Marqstats (Vahan),Inferred
+FY 2024-25,Rajasthan,70000,75000,72500,6.3,Approximate band; verify exact CSV export,Vahan-derived industry summary,Inferred
+FY 2024-25,Gujarat,58400,58400,58400,,Lower bound (58400+); verify exact CSV export,Marqstats (Vahan),Inferred
+FY 2024-25,Kerala,50000,50000,50000,,Lower bound (50000+); verify exact CSV export,Vahan-derived industry summary,Inferred

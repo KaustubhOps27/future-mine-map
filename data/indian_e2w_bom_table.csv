@@ -1,0 +1,12 @@
+oem,model,variant,capacity_kwh,chemistry_confirmed,cell_format_or_pack,pack_weight_kg,est_li_kg,est_ni_kg,est_co_kg,est_mn_kg,est_graphite_kg,est_cu_kg,est_al_kg,spec_confidence,notes_and_corrections
+Ather Energy,Ather 450X,2.9 kWh,2.9,NMC_AVG,21700 cylindrical; fixed Al-alloy IP67 casing,,0.28,1.89,0.33,0.38,2.61,2.47,3.63,Verified spec / Inferred metals,"Confirm exact NMC ratio (523/622/811) if OEM publishes"
+Ather Energy,Ather 450X,3.5 kWh,3.5,NMC_AVG,21700 cylindrical; fixed Al-alloy IP67 casing,,0.33,2.28,0.40,0.46,3.15,2.98,4.38,Verified spec / Inferred metals,"Ather 450 series strictly NMC"
+Ather Energy,Ather Rizta,LFP variant,2.9,LFP,Fixed IP67 pack,,0.33,0.00,0.00,0.00,3.34,2.90,4.35,Inferred kWh / Verified split chemistry,"Verify exact Rizta LFP variant kWh on official spec sheet before final BOM"
+Ola Electric,Ola S1 Pro,4.0 kWh (NMC),4.0,NMC_811,Cylindrical fixed pack,19.5,0.38,3.50,0.26,0.36,3.60,3.40,5.00,Verified spec / Inferred metals,"Pack weight ~19.5 kg reported by BatteryDesign; NMC 811/NCA cited"
+Ola Electric,Ola S1 Z,LFP (Bharat Cell),3.0,LFP,Portable/swappable LFP (verify kWh per pack),,0.35,0.00,0.00,0.00,3.45,3.00,4.50,Inferred kWh / Verified chemistry,"Ola uses dual-track NMC (premium) + LFP (mass-market Bharat Cell); verify exact S1 Z kWh"
+TVS Motor,TVS iQube,3.5 kWh,3.5,NMC_AVG,Fixed Al-extrusion IP67 pack,,0.33,2.28,0.40,0.46,3.15,2.98,4.38,Verified spec / Inferred metals,"CORRECTION: Older HTML guide listed iQube as LFP; TVS official spec confirms NMC"
+TVS Motor,TVS iQube ST,5.3 kWh,5.3,NMC_AVG,Fixed Al-extrusion IP67 pack,,0.50,3.45,0.61,0.69,4.77,4.51,6.63,Verified spec / Inferred metals,"CORRECTION: Older HTML guide listed iQube as LFP; TVS official spec confirms NMC"
+Bajaj Auto,Bajaj Chetak,3.5 kWh,3.5,NMC_AVG,Fixed IP67 pack,,0.33,2.28,0.40,0.46,3.15,2.98,4.38,Verified spec / Inferred metals,"CORRECTION: Older HTML guide listed Chetak as LFP; Bajaj confirms NMC"
+Hero MotoCorp,Vida V2 Pro,3.94 kWh,3.94,NMC_AVG,Dual removable/swappable packs,,0.37,2.56,0.45,0.51,3.55,3.35,4.93,Verified spec / Inferred metals,"Primary Vida lineup confirmed NMC; confirm V2 Lite/Plus split"
+River,River Indie,4.0 kWh,4.0,UNKNOWN_VERIFY,Fixed IP67 utility pack,,0.38,2.60,0.46,0.52,3.60,3.40,5.00,Inferred,"Metal estimates assume NMC_AVG placeholder until River confirms exact chemistry"
+Simple Energy,Simple One,5.0 kWh,5.0,UNKNOWN_VERIFY,Dual pack (~3.7 fixed + ~1.3 portable),,0.48,3.25,0.58,0.65,4.50,4.25,6.25,Inferred,"Metal estimates assume NMC_AVG placeholder until OEM confirms exact chemistry"
