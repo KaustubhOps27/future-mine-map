@@ -1,8 +1,4 @@
-# Future Mine Map
 
-Working datasets and source notes for our CSIR-NEERI Sustainovate AI 2026 project (Waste to Wealth and Circularity track). Built by a team of four B.Tech Production Engineering students at NIT Trichy.
-
-The idea is simple: estimate when and where electric two-wheeler (E-2W) batteries will retire across India, figure out roughly what metals are inside them, and pair that with basic pack tracking and scanning so fewer batteries leak to unapproved scrap buyers.
 
 ## What's in each file
 
